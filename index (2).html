@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geetanjali Dental | Advanced Dental Care, Malviya Nagar, New Delhi</title>
+<meta name="description" content="Geetanjali Dental - Modern dental clinic in Malviya Nagar, New Delhi offering painless dental treatments including implants, root canal, cosmetic dentistry, braces and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  :root {
+    --primary: #1a6fc4;
+    --primary-dark: #0f5aa8;
+    --primary-light: #e8f2fc;
+    --accent: #00b8d9;
+    --accent2: #16c79a;
+    --white: #ffffff;
+    --off-white: #f7fafd;
+    --text: #1a2332;
+    --text-muted: #6b7a8d;
+    --border: #dde8f4;
+    --shadow-sm: 0 2px 12px rgba(26,111,196,0.07);
+    --shadow-md: 0 8px 32px rgba(26,111,196,0.12);
+    --shadow-lg: 0 20px 60px rgba(26,111,196,0.15);
+    --radius: 16px;
+    --radius-sm: 10px;
+    --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  /* ===== SCROLLBAR ===== */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--off-white); }
+  ::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
+
+  /* ===== NAV ===== */
+  #navbar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid transparent;
+    transition: var(--transition);
+    padding: 0 2rem;
+  }
+  #navbar.scrolled {
+    border-bottom-color: var(--border);
+    box-shadow: var(--shadow-sm);
+  }
+  .nav-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 72px;
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: 12px;
+    text-decoration: none;
+  }
+  .nav-logo-icon {
+    width: 44px; height: 44px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 20px;
+    box-shadow: 0 4px 12px rgba(26,111,196,0.3);
+  }
+  .nav-logo-text { line-height: 1.2; }
+  .nav-logo-text strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem; color: var(--text);
+  }
+  .nav-logo-text span { font-size: 0.72rem; color: var(--text-muted); letter-spacing: 0.04em; }
+  .nav-links {
+    display: flex; align-items: center; gap: 0.25rem;
+    list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none; color: var(--text-muted);
+    font-size: 0.9rem; font-weight: 500;
+    padding: 0.5rem 0.85rem; border-radius: 8px;
+    transition: var(--transition);
+  }
+  .nav-links a:hover { color: var(--primary); background: var(--primary-light); }
+  .nav-cta {
+    background: var(--primary) !important;
+    color: white !important;
+    padding: 0.5rem 1.25rem !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 14px rgba(26,111,196,0.3);
+    transition: var(--transition) !important;
+  }
+  .nav-cta:hover { background: var(--primary-dark) !important; transform: translateY(-1px); box-shadow: 0 6px 20px rgba(26,111,196,0.4) !important; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; transition: var(--transition); }
+
+  /* ===== HERO ===== */
+  #home {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0f7ff 0%, #e8f4fd 40%, #f0fbff 100%);
+    display: flex; align-items: center;
+    padding: 100px 2rem 60px;
+    position: relative; overflow: hidden;
+  }
+  #home::before {
+    content: '';
+    position: absolute; top: -100px; right: -100px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(0,184,217,0.12) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  #home::after {
+    content: '';
+    position: absolute; bottom: -80px; left: -80px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(26,111,196,0.08) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: center;
+    position: relative; z-index: 1;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: white;
+    border: 1px solid var(--border);
+    color: var(--primary);
+    font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em;
+    padding: 6px 16px; border-radius: 50px;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    animation: fadeInUp 0.6s ease both;
+  }
+  .hero-badge i { font-size: 0.75rem; color: var(--accent2); }
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+    line-height: 1.2;
+    color: var(--text);
+    margin-bottom: 1.25rem;
+    animation: fadeInUp 0.6s 0.1s ease both;
+  }
+  .hero-title em { color: var(--primary); font-style: normal; }
+  .hero-sub {
+    font-size: 1.05rem; color: var(--text-muted);
+    max-width: 480px; line-height: 1.75;
+    margin-bottom: 2.25rem;
+    animation: fadeInUp 0.6s 0.2s ease both;
+  }
+  .hero-btns {
+    display: flex; gap: 1rem; flex-wrap: wrap;
+    animation: fadeInUp 0.6s 0.3s ease both;
+  }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--primary); color: white;
+    padding: 14px 28px; border-radius: 50px;
+    font-size: 0.95rem; font-weight: 600;
+    text-decoration: none; border: none; cursor: pointer;
+    box-shadow: 0 6px 24px rgba(26,111,196,0.35);
+    transition: var(--transition);
+  }
+  .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(26,111,196,0.4); }
+  .btn-outline {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: white; color: var(--primary);
+    padding: 14px 28px; border-radius: 50px;
+    font-size: 0.95rem; font-weight: 600;
+    text-decoration: none; border: 2px solid var(--primary);
+    cursor: pointer; transition: var(--transition);
+  }
+  .btn-outline:hover { background: var(--primary); color: white; transform: translateY(-2px); }
+  .hero-visual {
+    display: flex; align-items: center; justify-content: center;
+    animation: fadeInRight 0.8s 0.2s ease both;
+  }
+  .hero-card-stack { position: relative; width: 380px; height: 440px; }
+  .hero-main-card {
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background: white;
+    border-radius: 28px;
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 2.5rem;
+  }
+  .hero-tooth-icon {
+    width: 120px; height: 120px;
+    background: linear-gradient(135deg, var(--primary-light), #d0eaff);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.5rem;
+    font-size: 3.5rem;
+    animation: float 3s ease-in-out infinite;
+  }
+  .hero-main-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem; color: var(--text);
+    text-align: center; margin-bottom: 0.5rem;
+  }
+  .hero-main-card p { color: var(--text-muted); text-align: center; font-size: 0.9rem; }
+  .hero-stat-card {
+    position: absolute;
+    background: white; border-radius: var(--radius);
+    padding: 14px 18px;
+    box-shadow: var(--shadow-md);
+    display: flex; align-items: center; gap: 12px;
+    animation: float 3s ease-in-out infinite;
+  }
+  .hero-stat-card.s1 { bottom: 30px; left: -40px; animation-delay: 0.5s; }
+  .hero-stat-card.s2 { top: 40px; right: -40px; animation-delay: 1s; }
+  .stat-icon { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+  .stat-icon.blue { background: var(--primary-light); color: var(--primary); }
+  .stat-icon.green { background: #e8fdf5; color: var(--accent2); }
+  .stat-num { font-size: 1.2rem; font-weight: 700; color: var(--text); line-height: 1; }
+  .stat-lbl { font-size: 0.72rem; color: var(--text-muted); }
+
+  /* ===== HIGHLIGHTS ===== */
+  .highlights {
+    background: var(--white);
+    padding: 60px 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .highlights-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem;
+  }
+  .highlight-card {
+    display: flex; flex-direction: column; align-items: center;
+    text-align: center; padding: 1.75rem 1.25rem;
+    background: var(--off-white); border-radius: var(--radius);
+    border: 1px solid var(--border);
+    transition: var(--transition);
+  }
+  .highlight-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); background: white; }
+  .highlight-icon {
+    width: 56px; height: 56px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 1.4rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 6px 16px rgba(26,111,196,0.25);
+  }
+  .highlight-card h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.4rem; }
+  .highlight-card p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; }
+
+  /* ===== SECTION COMMON ===== */
+  section { padding: 90px 2rem; }
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+  .section-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--primary); font-size: 0.78rem; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+  .section-tag::before { content: ''; display: block; width: 24px; height: 2px; background: var(--primary); border-radius: 2px; }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    color: var(--text); line-height: 1.25;
+    margin-bottom: 1rem;
+  }
+  .section-sub { color: var(--text-muted); font-size: 1rem; max-width: 540px; line-height: 1.7; }
+  .section-header { margin-bottom: 3.5rem; }
+  .section-header.center { text-align: center; }
+  .section-header.center .section-tag { justify-content: center; }
+  .section-header.center .section-tag::before { display: none; }
+  .section-header.center .section-sub { margin: 0 auto; }
+
+  /* ===== ABOUT ===== */
+  #about { background: var(--off-white); }
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 5rem; align-items: center;
+  }
+  .about-visual { position: relative; }
+  .about-img-main {
+    background: linear-gradient(135deg, var(--primary-light), #cce4f8);
+    border-radius: 24px;
+    height: 420px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 7rem;
+    box-shadow: var(--shadow-md);
+    position: relative;
+    overflow: hidden;
+  }
+  .about-img-main::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(135deg, rgba(26,111,196,0.05), rgba(0,184,217,0.08));
+  }
+  .about-badge {
+    position: absolute; bottom: -20px; right: 20px;
+    background: white; border-radius: var(--radius);
+    padding: 16px 20px;
+    box-shadow: var(--shadow-md);
+    display: flex; align-items: center; gap: 12px;
+    min-width: 180px;
+  }
+  .about-badge-num { font-size: 1.8rem; font-weight: 700; color: var(--primary); line-height: 1; }
+  .about-badge-txt { font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; }
+  .about-content { padding-top: 1rem; }
+  .about-list { list-style: none; margin: 1.75rem 0; display: flex; flex-direction: column; gap: 0.75rem; }
+  .about-list li {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 0.95rem; color: var(--text);
+  }
+  .about-list li i { color: var(--accent2); font-size: 1rem; flex-shrink: 0; }
+
+  /* ===== SERVICES ===== */
+  #services { background: white; }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  .service-card {
+    background: var(--off-white); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 2rem;
+    transition: var(--transition);
+    position: relative; overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    transform: scaleX(0); transform-origin: left;
+    transition: var(--transition);
+  }
+  .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); background: white; border-color: var(--primary-light); }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-icon {
+    width: 60px; height: 60px;
+    background: linear-gradient(135deg, var(--primary-light), #d0eaff);
+    border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem; margin-bottom: 1.25rem;
+    transition: var(--transition);
+  }
+  .service-card:hover .service-icon {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: white;
+    box-shadow: 0 6px 16px rgba(26,111,196,0.3);
+  }
+  .service-card h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.6rem; }
+  .service-card p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.65; }
+
+  /* ===== DOCTOR ===== */
+  #doctor { background: var(--off-white); }
+  .doctor-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: auto 1fr; gap: 4rem; align-items: center;
+  }
+  .doctor-card {
+    background: white; border-radius: 28px;
+    padding: 2.5rem; text-align: center;
+    box-shadow: var(--shadow-md);
+    min-width: 300px; max-width: 320px;
+    border: 1px solid var(--border);
+  }
+  .doctor-avatar {
+    width: 140px; height: 140px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 4rem; color: white;
+    margin: 0 auto 1.25rem;
+    box-shadow: 0 8px 28px rgba(26,111,196,0.3);
+  }
+  .doctor-card h3 { font-family: 'Playfair Display', serif; font-size: 1.35rem; margin-bottom: 0.3rem; }
+  .doctor-card .spec { color: var(--primary); font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem; }
+  .doctor-stats {
+    display: flex; gap: 1rem; justify-content: center;
+    margin: 1.25rem 0; padding: 1.25rem 0;
+    border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  }
+  .doctor-stat { text-align: center; }
+  .doctor-stat strong { display: block; font-size: 1.3rem; color: var(--primary); }
+  .doctor-stat span { font-size: 0.75rem; color: var(--text-muted); }
+  .doctor-info h2 { font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 1.25rem; }
+  .doctor-info p { color: var(--text-muted); line-height: 1.8; margin-bottom: 1.25rem; }
+  .doctor-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  .doctor-tag {
+    background: var(--primary-light); color: var(--primary);
+    font-size: 0.8rem; font-weight: 500;
+    padding: 6px 14px; border-radius: 50px;
+    border: 1px solid rgba(26,111,196,0.15);
+  }
+
+  /* ===== APPOINTMENT ===== */
+  #appointment { background: white; }
+  .appt-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start;
+  }
+  .appt-info h2 { font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 1rem; }
+  .appt-info p { color: var(--text-muted); line-height: 1.75; margin-bottom: 2rem; }
+  .appt-points { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+  .appt-points li { display: flex; align-items: flex-start; gap: 14px; }
+  .appt-points li i { color: var(--primary); font-size: 1.1rem; margin-top: 2px; flex-shrink: 0; }
+  .appt-points li div strong { display: block; font-size: 0.95rem; margin-bottom: 2px; }
+  .appt-points li div span { font-size: 0.85rem; color: var(--text-muted); }
+  .appt-form {
+    background: var(--off-white); border: 1px solid var(--border);
+    border-radius: 24px; padding: 2.5rem;
+  }
+  .appt-form h3 { font-family: 'Playfair Display', serif; font-size: 1.6rem; margin-bottom: 1.75rem; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 1rem; }
+  .form-group label { font-size: 0.85rem; font-weight: 600; color: var(--text); }
+  .form-group input, .form-group textarea, .form-group select {
+    padding: 12px 16px; border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border);
+    font-family: 'DM Sans', sans-serif; font-size: 0.9rem;
+    background: white; color: var(--text);
+    transition: var(--transition); outline: none;
+    width: 100%;
+  }
+  .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(26,111,196,0.1);
+  }
+  .form-group textarea { resize: vertical; min-height: 100px; }
+  .form-submit {
+    width: 100%; padding: 14px;
+    background: var(--primary); color: white;
+    border: none; border-radius: 50px;
+    font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 600;
+    cursor: pointer; transition: var(--transition);
+    box-shadow: 0 6px 20px rgba(26,111,196,0.3);
+    margin-top: 0.5rem;
+  }
+  .form-submit:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(26,111,196,0.4); }
+  .form-success {
+    display: none; text-align: center; padding: 2rem;
+    background: #e8fdf5; border-radius: var(--radius); border: 1px solid #a8ecd4;
+  }
+  .form-success i { font-size: 2.5rem; color: var(--accent2); display: block; margin-bottom: 0.75rem; }
+  .form-success h4 { font-size: 1.1rem; color: var(--text); margin-bottom: 0.5rem; }
+  .form-success p { font-size: 0.88rem; color: var(--text-muted); }
+
+  /* ===== TESTIMONIALS ===== */
+  #testimonials { background: linear-gradient(135deg, #f0f7ff, #e8f8fd); }
+  .testimonials-slider { position: relative; overflow: hidden; }
+  .testimonials-track {
+    display: flex; gap: 1.5rem;
+    transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+  }
+  .testimonial-card {
+    background: white; border-radius: var(--radius);
+    padding: 2rem; min-width: calc(33.333% - 1rem);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    flex-shrink: 0;
+  }
+  .testi-stars { color: #f4b400; font-size: 0.9rem; margin-bottom: 1rem; }
+  .testi-quote { font-size: 0.92rem; line-height: 1.75; color: var(--text-muted); margin-bottom: 1.5rem; font-style: italic; }
+  .testi-author { display: flex; align-items: center; gap: 12px; }
+  .testi-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-weight: 700; font-size: 1rem; flex-shrink: 0;
+  }
+  .testi-author strong { display: block; font-size: 0.9rem; }
+  .testi-author span { font-size: 0.8rem; color: var(--text-muted); }
+  .slider-controls { display: flex; gap: 0.75rem; justify-content: center; margin-top: 2rem; }
+  .slider-btn {
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 1.5px solid var(--border); background: white;
+    color: var(--text); cursor: pointer; font-size: 0.9rem;
+    display: flex; align-items: center; justify-content: center;
+    transition: var(--transition);
+  }
+  .slider-btn:hover { background: var(--primary); color: white; border-color: var(--primary); }
+
+  /* ===== CONTACT ===== */
+  #contact { background: var(--off-white); }
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1.4fr; gap: 4rem;
+  }
+  .contact-info h2 { font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 0.75rem; }
+  .contact-info > p { color: var(--text-muted); margin-bottom: 2.5rem; line-height: 1.75; }
+  .contact-items { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem; }
+  .contact-item {
+    display: flex; align-items: flex-start; gap: 16px;
+    padding: 1.25rem; background: white; border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+  }
+  .contact-item-icon {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: var(--primary-light); color: var(--primary);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; flex-shrink: 0;
+  }
+  .contact-item strong { display: block; font-size: 0.85rem; margin-bottom: 3px; }
+  .contact-item a, .contact-item span { font-size: 0.9rem; color: var(--text-muted); text-decoration: none; }
+  .contact-item a:hover { color: var(--primary); }
+  .clinic-hours h4 { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.75rem; }
+  .hours-list { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+  .hours-list li { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+  .hours-list li:last-child { border-bottom: none; }
+  .hours-list li strong { color: var(--text); }
+  .map-box { border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-md); border: 1px solid var(--border); }
+  .map-box iframe { display: block; width: 100%; height: 420px; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #0e1c2e; color: rgba(255,255,255,0.7);
+    padding: 70px 2rem 0;
+  }
+  .footer-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1.3fr; gap: 3rem;
+    padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .footer-brand { max-width: 280px; }
+  .footer-logo {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 1rem;
+  }
+  .footer-logo-icon {
+    width: 42px; height: 42px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 18px;
+  }
+  .footer-logo-text strong { display: block; font-family: 'Playfair Display', serif; color: white; font-size: 1.1rem; }
+  .footer-logo-text span { font-size: 0.7rem; opacity: 0.6; }
+  .footer-brand p { font-size: 0.85rem; line-height: 1.7; opacity: 0.7; margin-bottom: 1.5rem; }
+  .social-links { display: flex; gap: 0.6rem; }
+  .social-link {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: rgba(255,255,255,0.07); color: rgba(255,255,255,0.7);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.9rem; text-decoration: none;
+    transition: var(--transition);
+  }
+  .social-link:hover { background: var(--primary); color: white; transform: translateY(-3px); }
+  .footer-col h4 { color: white; font-size: 0.9rem; font-weight: 600; margin-bottom: 1.25rem; letter-spacing: 0.03em; }
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+  .footer-links a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 0.85rem; transition: var(--transition); }
+  .footer-links a:hover { color: white; padding-left: 4px; }
+  .footer-contact-items { display: flex; flex-direction: column; gap: 0.75rem; }
+  .footer-contact-item { display: flex; align-items: flex-start; gap: 10px; font-size: 0.82rem; }
+  .footer-contact-item i { color: var(--accent); margin-top: 2px; flex-shrink: 0; }
+  .footer-bottom {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.5rem 0;
+    font-size: 0.82rem; opacity: 0.55;
+    flex-wrap: wrap; gap: 0.5rem;
+  }
+
+  /* ===== FLOATING BUTTONS ===== */
+  .float-btn {
+    position: fixed; right: 24px;
+    width: 56px; height: 56px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem; text-decoration: none;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.2);
+    z-index: 900; transition: var(--transition);
+  }
+  .float-btn:hover { transform: scale(1.1); }
+  .wa-btn { bottom: 24px; background: #25d366; color: white; }
+  .wa-btn:hover { background: #1ab854; }
+  .call-btn { bottom: 92px; background: var(--primary); color: white; }
+  .call-btn:hover { background: var(--primary-dark); }
+
+  /* ===== ANIMATIONS ===== */
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(40px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  .reveal {
+    opacity: 0; transform: translateY(28px);
+    transition: opacity 0.65s ease, transform 0.65s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+
+  /* ===== MOBILE ===== */
+  @media (max-width: 1024px) {
+    .hero-inner { gap: 2.5rem; }
+    .hero-card-stack { width: 320px; height: 380px; }
+    .hero-stat-card.s1 { left: -10px; }
+    .hero-stat-card.s2 { right: -10px; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-inner { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .nav-links.open {
+      display: flex; flex-direction: column;
+      position: fixed; top: 72px; left: 0; right: 0;
+      background: white; padding: 1.5rem;
+      box-shadow: var(--shadow-md);
+      border-top: 1px solid var(--border);
+      gap: 0.25rem; z-index: 999;
+    }
+    .hero-inner { grid-template-columns: 1fr; }
+    .hero-visual { display: none; }
+    .highlights-inner { grid-template-columns: repeat(2, 1fr); }
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    .doctor-inner { grid-template-columns: 1fr; }
+    .doctor-card { max-width: 100%; }
+    .appt-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .form-row { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .testimonials-track .testimonial-card { min-width: calc(100% - 0px); }
+    .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-brand { max-width: 100%; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+  }
+  @media (max-width: 480px) {
+    .highlights-inner { grid-template-columns: 1fr; }
+    section { padding: 60px 1.25rem; }
+    .hero-btns { flex-direction: column; }
+    .btn-primary, .btn-outline { justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <div class="nav-logo-icon"><i class="fa-solid fa-tooth"></i></div>
+      <div class="nav-logo-text">
+        <strong>Geetanjali Dental</strong>
+        <span>Malviya Nagar, New Delhi</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#doctor">Doctors</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#appointment" class="nav-cta">Book Appointment</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-circle-check"></i> Trusted Dental Care in New Delhi</div>
+      <h1 class="hero-title">Advanced Dental Care for a <em>Healthy, Confident</em> Smile</h1>
+      <p class="hero-sub">Experience modern, painless dentistry with cutting-edge technology and a compassionate, patient-first approach. Your perfect smile starts here.</p>
+      <div class="hero-btns">
+        <a href="#appointment" class="btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Appointment</a>
+        <a href="tel:+918510041410" class="btn-outline"><i class="fa-solid fa-phone"></i> Call Now</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hero-main-card">
+          <div class="hero-tooth-icon">🦷</div>
+          <h3>Expert Dental Care</h3>
+          <p>Modern clinic with advanced equipment</p>
+        </div>
+        <div class="hero-stat-card s1">
+          <div class="stat-icon blue"><i class="fa-solid fa-user-doctor"></i></div>
+          <div>
+            <div class="stat-num">10+</div>
+            <div class="stat-lbl">Years Experience</div>
+          </div>
+        </div>
+        <div class="hero-stat-card s2">
+          <div class="stat-icon green"><i class="fa-solid fa-face-smile"></i></div>
+          <div>
+            <div class="stat-num">5000+</div>
+            <div class="stat-lbl">Happy Patients</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<div class="highlights">
+  <div class="highlights-inner">
+    <div class="highlight-card reveal">
+      <div class="highlight-icon"><i class="fa-solid fa-user-doctor"></i></div>
+      <h4>Experienced Dentists</h4>
+      <p>Qualified professionals with years of specialised clinical expertise.</p>
+    </div>
+    <div class="highlight-card reveal reveal-delay-1">
+      <div class="highlight-icon"><i class="fa-solid fa-microscope"></i></div>
+      <h4>Advanced Technology</h4>
+      <p>Latest dental equipment for accurate diagnosis and treatment.</p>
+    </div>
+    <div class="highlight-card reveal reveal-delay-2">
+      <div class="highlight-icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <h4>Sterilized Equipment</h4>
+      <p>Strict sterilisation protocols ensuring safe, infection-free care.</p>
+    </div>
+    <div class="highlight-card reveal reveal-delay-3">
+      <div class="highlight-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+      <h4>Patient-Friendly Care</h4>
+      <p>Gentle, compassionate treatments tailored for patient comfort.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-img-main">🏥</div>
+        <div class="about-badge">
+          <div class="about-badge-num">5000+</div>
+          <div class="about-badge-txt">Satisfied patients<br>across New Delhi</div>
+        </div>
+      </div>
+      <div class="about-content reveal reveal-delay-1">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Your Trusted Dental Partner in Malviya Nagar</h2>
+        <p style="color:var(--text-muted);line-height:1.8;margin-bottom:0.75rem;">Geetanjali Dental is a modern, state-of-the-art dental clinic nestled in the heart of Malviya Nagar, New Delhi. Founded with a mission to deliver world-class dental healthcare in a warm, comfortable environment, we combine clinical excellence with genuine compassion.</p>
+        <p style="color:var(--text-muted);line-height:1.8;">We believe that great dental care is not just about technology — it's about building lasting relationships with patients and treating every smile as unique. From routine check-ups to complex smile makeovers, we are committed to painless, hygienic, and personalised care.</p>
+        <ul class="about-list">
+          <li><i class="fa-solid fa-circle-check"></i> Painless procedures using modern anaesthetic techniques</li>
+          <li><i class="fa-solid fa-circle-check"></i> Fully equipped with digital X-ray & sterilisation units</li>
+          <li><i class="fa-solid fa-circle-check"></i> Transparent pricing with no hidden charges</li>
+          <li><i class="fa-solid fa-circle-check"></i> Flexible appointment slots including evenings</li>
+          <li><i class="fa-solid fa-circle-check"></i> Warm, anxiety-free environment for all ages</li>
+        </ul>
+        <a href="#appointment" class="btn-primary" style="width:fit-content;"><i class="fa-solid fa-calendar-plus"></i> Schedule a Visit</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-tag">Our Services</div>
+      <h2 class="section-title">Comprehensive Dental Treatments</h2>
+      <p class="section-sub">We offer a full range of dental services using the latest technology to ensure you receive the best possible care.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🦷</div>
+        <h3>Root Canal Treatment</h3>
+        <p>Painless, single-sitting root canal therapy using modern rotary instruments. We save your natural tooth with minimal discomfort and long-lasting results.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">🔩</div>
+        <h3>Dental Implants</h3>
+        <p>Permanent tooth replacement with titanium implants that look, feel and function exactly like natural teeth. Restore your smile and confidence forever.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">✨</div>
+        <h3>Teeth Whitening</h3>
+        <p>Professional in-office and take-home whitening treatments that safely brighten your smile by several shades in a single appointment.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">💎</div>
+        <h3>Cosmetic Dentistry</h3>
+        <p>Porcelain veneers, bonding, tooth reshaping and more to perfect the aesthetics of your smile. Beautiful, natural-looking results every time.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">😁</div>
+        <h3>Braces & Orthodontics</h3>
+        <p>Metal braces, ceramic braces, and clear aligner solutions to correct misaligned teeth and bite issues for children and adults alike.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">🔬</div>
+        <h3>Dental Checkups</h3>
+        <p>Routine examinations, professional cleaning, and digital X-rays to detect issues early and maintain optimum oral health year-round.</p>
+      </div>
+      <div class="service-card reveal" style="grid-column: 2;">
+        <div class="service-icon">🌟</div>
+        <h3>Smile Makeover</h3>
+        <p>A comprehensive, customised treatment plan combining multiple cosmetic procedures to completely transform and rejuvenate your entire smile.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTOR -->
+<section id="doctor">
+  <div class="section-inner">
+    <div class="section-header center" style="margin-bottom:3rem;">
+      <div class="section-tag">Our Team</div>
+      <h2 class="section-title">Meet Our Expert Dentist</h2>
+      <p class="section-sub">Led by a highly qualified and experienced dental professional committed to your oral health.</p>
+    </div>
+    <div class="doctor-inner">
+      <div class="doctor-card reveal">
+        <div class="doctor-avatar"><i class="fa-solid fa-user-doctor"></i></div>
+        <h3>Dr. Geetanjali</h3>
+        <div class="spec">BDS, MDS — Dental Surgeon</div>
+        <div class="doctor-stats">
+          <div class="doctor-stat"><strong>10+</strong><span>Years Exp.</span></div>
+          <div class="doctor-stat"><strong>5000+</strong><span>Patients</span></div>
+          <div class="doctor-stat"><strong>98%</strong><span>Success</span></div>
+        </div>
+        <p style="font-size:0.82rem;color:var(--text-muted);text-align:center;">Specialising in Implantology & Cosmetic Dentistry</p>
+      </div>
+      <div class="doctor-info reveal reveal-delay-1">
+        <h2>Compassionate Care from a Specialist You Can Trust</h2>
+        <p>Dr. Geetanjali is a highly accomplished dental surgeon with over a decade of clinical experience across a wide spectrum of dental disciplines. After completing her BDS from a premier dental institution, she pursued advanced specialisation in restorative and cosmetic dentistry, enabling her to deliver outstanding outcomes for her patients.</p>
+        <p>Her philosophy is simple: every patient deserves a pain-free, dignified dental experience. She is known for her gentle touch, thorough consultations, and the ability to put even the most anxious patients at ease. Dr. Geetanjali stays current with the latest advancements in dental science through ongoing education and international training.</p>
+        <div class="doctor-tags">
+          <span class="doctor-tag">Dental Implants</span>
+          <span class="doctor-tag">Root Canal</span>
+          <span class="doctor-tag">Cosmetic Dentistry</span>
+          <span class="doctor-tag">Orthodontics</span>
+          <span class="doctor-tag">Smile Makeover</span>
+          <span class="doctor-tag">Teeth Whitening</span>
+        </div>
+        <div style="margin-top:2rem;">
+          <a href="#appointment" class="btn-primary"><i class="fa-solid fa-calendar-check"></i> Book with Dr. Geetanjali</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section id="appointment">
+  <div class="section-inner">
+    <div class="appt-grid">
+      <div class="appt-info reveal">
+        <div class="section-tag">Book Appointment</div>
+        <h2>Schedule Your Visit Today</h2>
+        <p>Taking that first step toward better dental health is easy. Fill in the form and our team will confirm your appointment within a few hours.</p>
+        <ul class="appt-points">
+          <li>
+            <i class="fa-solid fa-clock"></i>
+            <div><strong>Quick Confirmation</strong><span>We'll confirm your slot within 2–4 hours</span></div>
+          </li>
+          <li>
+            <i class="fa-solid fa-shield-halved"></i>
+            <div><strong>Hassle-Free Process</strong><span>No waiting queues — walk in for your slot</span></div>
+          </li>
+          <li>
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            <div><strong>Transparent Pricing</strong><span>Know costs upfront — no surprise bills</span></div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div><strong>Need Urgent Help?</strong><span>Call us: <a href="tel:+918510041410" style="color:var(--primary);">+91-8510041410</a></span></div>
+          </li>
+        </ul>
+      </div>
+      <div class="appt-form reveal reveal-delay-1">
+        <h3>Book an Appointment</h3>
+        <div id="apptFormWrap">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="apptName" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" id="apptPhone" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="apptEmail" placeholder="your@email.com">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Preferred Date *</label>
+              <input type="date" id="apptDate" required>
+            </div>
+            <div class="form-group">
+              <label>Service Required</label>
+              <select id="apptService">
+                <option value="">Select a service</option>
+                <option>Root Canal Treatment</option>
+                <option>Dental Implants</option>
+                <option>Teeth Whitening</option>
+                <option>Cosmetic Dentistry</option>
+                <option>Braces & Orthodontics</option>
+                <option>Dental Checkup</option>
+                <option>Smile Makeover</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Message / Concern</label>
+            <textarea id="apptMsg" placeholder="Describe your dental concern or any special requirements..."></textarea>
+          </div>
+          <button class="form-submit" onclick="submitForm()">
+            <i class="fa-solid fa-calendar-check"></i> &nbsp;Confirm Appointment Request
+          </button>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <i class="fa-solid fa-circle-check"></i>
+          <h4>Appointment Request Received!</h4>
+          <p>Thank you! We've received your appointment request and will confirm your slot via phone or email within 2–4 hours. See you at Geetanjali Dental!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-tag">Patient Reviews</div>
+      <h2 class="section-title">What Our Patients Say</h2>
+      <p class="section-sub">Hundreds of satisfied patients trust Geetanjali Dental for their oral health. Here's what a few of them have to share.</p>
+    </div>
+    <div class="testimonials-slider">
+      <div class="testimonials-track" id="testiTrack">
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"I had severe tooth pain for weeks and was terrified of the dentist. Dr. Geetanjali made me feel completely at ease. The root canal was absolutely painless — I couldn't believe it! Highly recommend this clinic to anyone who fears dental visits."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">R</div>
+            <div><strong>Rahul Sharma</strong><span>Root Canal Patient, Malviya Nagar</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"Got my dental implants done here and the results are just amazing. Looks and feels exactly like my natural teeth. The clinic is very hygienic and modern. The staff is warm and professional. Best dental clinic in South Delhi without a doubt!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">P</div>
+            <div><strong>Priya Mehta</strong><span>Dental Implant Patient, Saket</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"My daughter's teeth were quite misaligned and we were worried. Dr. Geetanjali explained everything so clearly and the braces treatment has been going brilliantly. The doctor is patient and excellent with kids. We're very happy with the progress!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">A</div>
+            <div><strong>Anita Kapoor</strong><span>Orthodontics Patient's Mother, Hauz Khas</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"The teeth whitening treatment gave me incredible results in just one session. My teeth are visibly brighter and I feel so much more confident smiling. The equipment is modern and the procedure was comfortable. Will definitely come back!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">S</div>
+            <div><strong>Saurabh Gupta</strong><span>Whitening Patient, Greater Kailash</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"I travelled from Noida specifically to visit this clinic after reading the reviews, and I am glad I did. The smile makeover completely transformed my appearance. Dr. Geetanjali's attention to detail is remarkable. Worth every penny!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">N</div>
+            <div><strong>Neha Verma</strong><span>Smile Makeover Patient, Noida</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testi-stars">★★★★☆</div>
+          <p class="testi-quote">"Very professional and clean clinic. The doctor listened carefully to my concerns and explained the treatment plan thoroughly. Pricing is transparent and fair. The whole experience was far better than my previous dental visits. Would recommend!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">V</div>
+            <div><strong>Vikram Singh</strong><span>Regular Checkup Patient, Lajpat Nagar</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn" onclick="slideLeft()"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="slider-btn" onclick="slideRight()"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Visit Us or Get in Touch</h2>
+      <p class="section-sub">We're conveniently located in Geetanjali Enclave, Malviya Nagar. Walk in or book an appointment.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h2>Contact Information</h2>
+        <p>We're here to answer your questions and schedule your visit. Reach out through any of the channels below.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <strong>Clinic Address</strong>
+              <span>B-17, Ground Floor, Geetanjali Enclave,<br>Malviya Nagar, New Delhi – 110017</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+918510041410">+91-8510041410</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:geetanjalidentaloptions@gmail.com">geetanjalidentaloptions@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="clinic-hours">
+          <h4><i class="fa-regular fa-clock" style="color:var(--primary);margin-right:6px;"></i> Clinic Hours</h4>
+          <ul class="hours-list">
+            <li><strong>Monday – Friday</strong><span>9:00 AM – 8:00 PM</span></li>
+            <li><strong>Saturday</strong><span>9:00 AM – 6:00 PM</span></li>
+            <li><strong>Sunday</strong><span>10:00 AM – 2:00 PM</span></li>
+            <li><strong>Emergency</strong><span>Call +91-8510041410</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="map-box reveal reveal-delay-1">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.6784432578497!2d77.2095!3d28.5275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce1c8bbb4a391%3A0x0!2sGeetanjali+Enclave%2C+Malviya+Nagar%2C+New+Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Geetanjali Dental Location - Malviya Nagar, New Delhi"
+          style="border:0;">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <div class="footer-logo-icon"><i class="fa-solid fa-tooth"></i></div>
+        <div class="footer-logo-text">
+          <strong>Geetanjali Dental</strong>
+          <span>Malviya Nagar, New Delhi</span>
+        </div>
+      </div>
+      <p>Your trusted partner for advanced, painless dental care in New Delhi. Modern technology, experienced dentists, and a patient-first approach — every time.</p>
+      <div class="social-links">
+        <a href="https://wa.me/918510041410" class="social-link" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://facebook.com" class="social-link" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://instagram.com" class="social-link" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://twitter.com" class="social-link" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctor">Our Doctor</a></li>
+        <li><a href="#appointment">Book Appointment</a></li>
+        <li><a href="#testimonials">Patient Reviews</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Our Services</h4>
+      <ul class="footer-links">
+        <li><a href="#services">Root Canal Treatment</a></li>
+        <li><a href="#services">Dental Implants</a></li>
+        <li><a href="#services">Teeth Whitening</a></li>
+        <li><a href="#services">Cosmetic Dentistry</a></li>
+        <li><a href="#services">Braces & Orthodontics</a></li>
+        <li><a href="#services">Dental Checkups</a></li>
+        <li><a href="#services">Smile Makeover</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Details</h4>
+      <div class="footer-contact-items">
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>B-17, Ground Floor, Geetanjali Enclave, Malviya Nagar, New Delhi – 110017</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:+918510041410" style="color:inherit;text-decoration:none;">+91-8510041410</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:geetanjalidentaloptions@gmail.com" style="color:inherit;text-decoration:none;">geetanjalidentaloptions@gmail.com</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-regular fa-clock"></i>
+          <span>Mon–Fri: 9am–8pm | Sat: 9am–6pm</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Geetanjali Dental. All rights reserved.</span>
+    <span>B-17 Geetanjali Enclave, Malviya Nagar, New Delhi</span>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/918510041410?text=Hi%20Geetanjali%20Dental%2C%20I%20would%20like%20to%20book%20an%20appointment." class="float-btn wa-btn" title="Chat on WhatsApp" target="_blank" rel="noopener">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+<a href="tel:+918510041410" class="float-btn call-btn" title="Call Now">
+  <i class="fa-solid fa-phone"></i>
+</a>
+
+<script>
+  // Sticky nav
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // Mobile nav
+  function toggleNav() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+  document.querySelectorAll('#navLinks a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
+  });
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Testimonials slider
+  let testiIndex = 0;
+  const track = document.getElementById('testiTrack');
+  function getSlideCount() {
+    const w = window.innerWidth;
+    if(w <= 768) return 1;
+    if(w <= 1024) return 2;
+    return 3;
+  }
+  function updateSlider() {
+    const cards = track.querySelectorAll('.testimonial-card');
+    const slideCount = getSlideCount();
+    const maxIndex = cards.length - slideCount;
+    if(testiIndex > maxIndex) testiIndex = maxIndex;
+    if(testiIndex < 0) testiIndex = 0;
+    const cardW = track.offsetWidth / slideCount;
+    track.style.transform = `translateX(-${testiIndex * (cardW + 24)}px)`;
+  }
+  function slideLeft() { testiIndex = Math.max(0, testiIndex - 1); updateSlider(); }
+  function slideRight() {
+    const cards = track.querySelectorAll('.testimonial-card').length;
+    const maxIndex = cards - getSlideCount();
+    testiIndex = Math.min(maxIndex, testiIndex + 1);
+    updateSlider();
+  }
+  window.addEventListener('resize', updateSlider);
+  setInterval(() => { slideRight(); if(testiIndex >= track.querySelectorAll('.testimonial-card').length - getSlideCount()) testiIndex = -1; }, 5000);
+
+  // Appointment form
+  function submitForm() {
+    const name = document.getElementById('apptName').value.trim();
+    const phone = document.getElementById('apptPhone').value.trim();
+    const date = document.getElementById('apptDate').value;
+    if(!name || !phone || !date) {
+      alert('Please fill in all required fields (Name, Phone, Date).');
+      return;
+    }
+    document.getElementById('apptFormWrap').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  }
+
+  // Set min date for date picker
+  document.getElementById('apptDate').min = new Date().toISOString().split('T')[0];
+
+  // Smooth scrolling for all anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if(target) {
+        const offset = 80;
+        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
